@@ -4,6 +4,9 @@ site:
 
 content:
   sources:
+    - url: .
+      branches: main
+      start_path: docs
     - url: https://github.com/stueberm1/riskmanager-requirements.git
       branches: main
       start_path: /
