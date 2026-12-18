@@ -1,6 +1,6 @@
 site:
   title: Risiko- & Tech-Debt-Dokumentation
-  start_page: requirements::index.adoc
+  start_page: home::index.adoc
 
 content:
   sources:
