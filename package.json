@@ -2,7 +2,7 @@
   "name": "risiko-doku",
   "private": true,
   "scripts": {
-    "build": "antora antora-playbook.yml"
+    "build": "antora --stacktrace --fetch antora-playbook.yml"
   },
   "devDependencies": {
     "@antora/cli": "^3.1.9",
