@@ -5,6 +5,7 @@ on:
     branches:
       - main
   repository_dispatch:
+    types: [update-docs]
   workflow_dispatch:
 
 permissions:
