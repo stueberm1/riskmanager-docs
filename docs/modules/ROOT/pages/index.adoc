@@ -2,3 +2,6 @@
 
 This page contains all relevant documentation about
 requirements, architecture and usage (inkl. public APIs) of the risk-manager tool.
+
+
+* xref:risk-manager-technical-documentation:index.adoc[Implementation close documentations]
